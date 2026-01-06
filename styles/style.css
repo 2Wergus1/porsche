@@ -246,3 +246,7 @@ body {
 .nav:nth-of-type(2) {
   background: green;
 }
+
+.nav:nth-of-type(3) {
+  background: purple;
+}
